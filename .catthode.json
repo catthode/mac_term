@@ -1,5 +1,11 @@
 {
   "name": "macOS Terminal",
-  "icon": "fa-brands fa-apple",
-  "description": "Native profile for the default macOS terminal emulator."
+  "description": "Native Terminal profile with true black and a tungsten ANSI palette.",
+  "keywords": "macos terminal apple profile",
+  "icon": {
+    "glyph": "⌘"
+  },
+  "install": {
+    "text": "open Catthode.terminal"
+  }
 }
